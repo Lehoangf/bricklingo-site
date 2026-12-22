@@ -6,10 +6,14 @@
 <title>BrickLingo: học ngoại ngữ trên máy chơi game cầm tay</title>
 <meta name="description" content="Học tiếng Anh, Trung, Nhật, Hàn, Pháp, Tây Ban Nha trên TrimUI Brick Pro. Bài ngắn mỗi ngày, nghe và nói bằng nút bấm. Chạy trên KNULLI, Stock, NextUI, SpruceOS, muOS.">
 <link rel="canonical" href="https://bricklingo.retrohub.info/">
+<link rel="alternate" hreflang="vi" href="https://bricklingo.retrohub.info/">
+<link rel="alternate" hreflang="en" href="https://bricklingo.retrohub.info/en/">
+<link rel="alternate" hreflang="x-default" href="https://bricklingo.retrohub.info/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BrickLingo">
 <meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="BrickLingo: học ngoại ngữ trên máy chơi game cầm tay">
 <meta property="og:description" content="Học tiếng Anh, Trung, Nhật, Hàn, Pháp, Tây Ban Nha trên TrimUI Brick Pro. Bài ngắn mỗi ngày, nghe và nói bằng nút bấm. Chạy trên KNULLI, Stock, NextUI, SpruceOS, muOS.">
 <meta property="og:url" content="https://bricklingo.retrohub.info/">
@@ -21,7 +25,7 @@
 <meta name="twitter:title" content="BrickLingo: học ngoại ngữ trên máy chơi game cầm tay">
 <meta name="twitter:description" content="Học tiếng Anh, Trung, Nhật, Hàn, Pháp, Tây Ban Nha trên TrimUI Brick Pro. Bài ngắn mỗi ngày, nghe và nói bằng nút bấm. Chạy trên KNULLI, Stock, NextUI, SpruceOS, muOS.">
 <meta name="twitter:image" content="https://bricklingo.retrohub.info/og.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "BrickLingo", "url": "https://bricklingo.t3st1cle.id.vn/", "applicationCategory": "EducationalApplication", "operatingSystem": "KNULLI, TrimUI Stock, CrossMix, NextUI, SpruceOS, muOS", "description": "Học tiếng Anh, Trung, Nhật, Hàn, Pháp, Tây Ban Nha trên TrimUI Brick Pro. Bài ngắn mỗi ngày, nghe và nói bằng nút bấm. Chạy trên KNULLI, Stock, NextUI, SpruceOS, muOS.", "image": "https://bricklingo.t3st1cle.id.vn/og.jpg", "inLanguage": ["vi", "en", "zh", "ja", "ko", "fr", "es"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": "https://bricklingo.t3st1cle.id.vn/#tai"}, {"@type": "WebSite", "name": "BrickLingo", "url": "https://bricklingo.t3st1cle.id.vn/", "inLanguage": "vi"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "BrickLingo", "url": "https://bricklingo.retrohub.info/", "applicationCategory": "EducationalApplication", "operatingSystem": "KNULLI, TrimUI Stock, CrossMix, NextUI, SpruceOS, muOS", "description": "Học tiếng Anh, Trung, Nhật, Hàn, Pháp, Tây Ban Nha trên TrimUI Brick Pro. Bài ngắn mỗi ngày, nghe và nói bằng nút bấm. Chạy trên KNULLI, Stock, NextUI, SpruceOS, muOS.", "image": "https://bricklingo.retrohub.info/og.jpg", "inLanguage": ["vi", "en", "zh", "ja", "ko", "fr", "es"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": "https://bricklingo.retrohub.info/#tai", "author": {"@type": "Person", "name": "Lehoangf", "url": "https://github.com/Lehoangf"}, "sameAs": ["https://www.facebook.com/bricklingo/"]}, {"@type": "WebSite", "name": "BrickLingo", "url": "https://bricklingo.retrohub.info/", "inLanguage": "vi", "sameAs": ["https://www.facebook.com/bricklingo/"]}]}</script>
 <meta name="theme-color" content="#ff6a00">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
@@ -139,6 +143,9 @@ code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 
 .chip.beta{background:#fff0d9;color:#a45a00}
 .chip.ok{background:#dff5e6;color:#17803d}
 @media (max-width:640px){.support li{grid-template-columns:1fr auto}.support span:last-child{grid-column:1/-1}.support .info{grid-template-columns:1fr}}
+.links{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;max-width:520px}
+.links a{display:block;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;font-weight:800;color:var(--ink);text-decoration:none}
+.links a:hover,.links a:focus-visible{border-color:var(--orange);outline:none}
 table{border-collapse:collapse;width:100%;background:#fff;border:1px solid var(--line)}
 th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 th{width:220px;font-weight:800}
@@ -147,7 +154,8 @@ summary{font-weight:800;cursor:pointer}details p{margin-top:8px}
 footer{margin-top:64px;border-top:2px solid var(--ink);padding:24px 0 40px;font-size:14px;color:var(--soft)}
 @media (max-width:860px){.hero{grid-template-columns:1fr}.pair{grid-template-columns:1fr}
   .day li{grid-template-columns:1fr;gap:6px;padding-left:64px}th{width:38%}}
-@media (max-width:420px){nav{gap:12px;font-size:14px;flex-wrap:nowrap;white-space:nowrap}header img{height:22px}}
+@media (max-width:520px){nav .own{display:none}}
+@media (max-width:420px){nav{gap:10px;font-size:13px;flex-wrap:nowrap;white-space:nowrap}header img{height:22px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -155,7 +163,7 @@ footer{margin-top:64px;border-top:2px solid var(--ink);padding:24px 0 40px;font-
 <body>
 <header class="wrap">
   <a href="./"><img src="logo.png" alt="BrickLingo"></a>
-  <nav><a href="#tinhnang">Tính năng</a><a href="#tai">Tải về</a><a href="https://bricklingo.t3st1cle.id.vn/app">Đăng nhập</a></nav>
+  <nav><a href="#tinhnang">Tính năng</a><a href="#tai">Tải về</a><a href="#lienhe">Hỗ trợ</a><a href="https://bricklingo.t3st1cle.id.vn/app" class="own">Đăng nhập</a><a href="en/" hreflang="en" lang="en">EN</a></nav>
 </header>
 
 <main>
@@ -249,10 +257,21 @@ footer{margin-top:64px;border-top:2px solid var(--ink);padding:24px 0 40px;font-
   <details><summary>Đang tải bộ chấm giọng thì mất mạng?</summary><p>Bạn vẫn học bình thường, câu luyện nói thì tự chấm. Lần sau có mạng, app tải lại.</p></details>
   <details><summary>App không mở được thì làm gì?</summary><p>Gửi tệp <code>log.txt</code> cho người phát triển: <code>roms/ports/bricklingo/log.txt</code> trên KNULLI, <code>Apps/BrickLingo/log.txt</code> trên Stock.</p></details>
 </section>
+<section class="wrap" id="lienhe">
+  <h2>Hỗ trợ và cộng đồng</h2>
+  <p>Gặp lỗi hoặc muốn góp ý? Vào nhóm và gửi tệp <code>log.txt</code> của app.</p>
+  <ul class="links">
+    <li><a href="https://zalo.me/g/reoiocmxtf4h4srua9rr" target="_blank" rel="noopener">Nhóm hỗ trợ BrickLingo trên Zalo</a></li>
+    <li><a href="https://t.me/+Innpd2FzQIYyYzdl" target="_blank" rel="noopener">Nhóm hỗ trợ BrickLingo trên Telegram</a></li>
+    <li><a href="https://zalo.me/g/19o2o8wrlicweodfghcn" target="_blank" rel="noopener">Cộng đồng RetroHub trên Zalo</a></li>
+    <li><a href="https://t.me/retrohubtool" target="_blank" rel="noopener">Cộng đồng RetroHub trên Telegram</a></li>
+    <li><a href="https://www.facebook.com/bricklingo/" target="_blank" rel="noopener">Trang Facebook BrickLingo</a></li>
+  </ul>
+</section>
 </main>
 
 <footer class="wrap">
-  © 2026 BrickLingo. Dùng segno (BSD), Vosk (Apache 2.0), phông Nunito và Noto Sans CJK (SIL OFL).
+  © 2026 BrickLingo, Lehoangf. Dùng segno (BSD), Vosk (Apache 2.0), phông Nunito và Noto Sans CJK (SIL OFL).
   TrimUI và KNULLI là tên của chủ sở hữu tương ứng.
 </footer>
 

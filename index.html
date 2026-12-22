@@ -191,7 +191,7 @@ footer .legal{max-width:none;margin-top:34px;padding-top:18px;border-top:1px sol
 </style>
 </head>
 <body>
-<div class="bar" id="bar"><header class="wrap">
+<div class="bar" id="topbar"><header class="wrap">
   <a href="./"><img src="logo.png" alt="BrickLingo"></a>
   <nav><a href="#tinhnang">Tính năng</a><a href="#lienhe">Hỗ trợ</a><a href="https://bricklingo.t3st1cle.id.vn/app" class="own">Đăng nhập</a><a href="en/" hreflang="en" lang="en" class="lang">EN</a><a href="#tai" class="cta">Tải về</a></nav>
 </header></div>
@@ -318,7 +318,7 @@ footer .legal{max-width:none;margin-top:34px;padding-top:18px;border-top:1px sol
 </footer>
 
 <script>
-addEventListener('scroll', () => document.getElementById('bar').classList.toggle('on', scrollY > 8), {passive: true});
+addEventListener('scroll', () => document.getElementById('topbar').classList.toggle('on', scrollY > 8), {passive: true});
 const SCREENS = [["home", "Lộ trình", "lộ trình bài học"], ["quiz", "Đang học", "câu hỏi bốn đáp án"],
   ["match", "Nối từ", "bài nối từ với nghĩa"], ["cards", "Thẻ ghi nhớ", "thẻ ghi nhớ"], ["story", "Bài đọc", "bài đọc tiếng Trung"],
   ["grammar", "Ngữ pháp", "bài ngữ pháp"], ["hub", "Khám phá", "trò chơi và luyện tập"], ["quests", "Nhiệm vụ", "nhiệm vụ và huy hiệu"],

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lehoangf.github.io/bricklingo-site/sitemap.xml
+Sitemap: https://bricklingo.retrohub.info/sitemap.xml
